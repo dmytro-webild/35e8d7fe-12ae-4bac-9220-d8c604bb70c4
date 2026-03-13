@@ -103,7 +103,7 @@ export default function CategoriesPage() {
               author: "High-octane excitement",
               description: "Epic battles, thrilling combat, and breathtaking adventures that keep you on the edge of your seat. Perfect for adrenaline junkies.",
               tags: ["Fighting", "Adventure", "Intense"],
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AtkMMsHdw0e6wDxpSYOYOFUtLd/action-packed-anime-poster-with-intense--1773419313938-65ab8b7b.png",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AtkMMsHdw0e6wDxpSYOYOFUtLd/action-packed-anime-poster-with-intense--1773419313938-65ab8b7b.png?_wi=5",
               imageAlt: "Action & Adventure anime",
             },
             {
@@ -112,7 +112,7 @@ export default function CategoriesPage() {
               author: "Heartfelt emotions",
               description: "Beautiful love stories and emotional journeys that touch the heart and leave lasting impressions. For those who believe in love.",
               tags: ["Love", "Drama", "Emotions"],
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AtkMMsHdw0e6wDxpSYOYOFUtLd/popular-anime-series-poster-featuring-be-1773419313374-2274cc9a.png",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AtkMMsHdw0e6wDxpSYOYOFUtLd/popular-anime-series-poster-featuring-be-1773419313374-2274cc9a.png?_wi=5",
               imageAlt: "Romance & Drama anime",
             },
             {
@@ -121,7 +121,7 @@ export default function CategoriesPage() {
               author: "Futuristic visions",
               description: "Dystopian futures, advanced technology, and mind-bending concepts that expand imagination. Explore worlds beyond reality.",
               tags: ["Tech", "Future", "Innovation"],
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AtkMMsHdw0e6wDxpSYOYOFUtLd/upcoming-anime-teaser-poster-with-myster-1773419313972-2a5038a0.png",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AtkMMsHdw0e6wDxpSYOYOFUtLd/upcoming-anime-teaser-poster-with-myster-1773419313972-2a5038a0.png?_wi=6",
               imageAlt: "Sci-Fi & Cyberpunk anime",
             },
             {
@@ -130,7 +130,7 @@ export default function CategoriesPage() {
               author: "Magical worlds",
               description: "Enchanted realms, mystical powers, and epic quests in worlds beyond imagination. Enter dimensions of pure fantasy.",
               tags: ["Magic", "Fantasy", "Quest"],
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AtkMMsHdw0e6wDxpSYOYOFUtLd/new-anime-series-teaser-poster-with-intr-1773419313276-879056d4.png",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AtkMMsHdw0e6wDxpSYOYOFUtLd/new-anime-series-teaser-poster-with-intr-1773419313276-879056d4.png?_wi=5",
               imageAlt: "Fantasy & Magic anime",
             },
             {
@@ -139,7 +139,7 @@ export default function CategoriesPage() {
               author: "Suspenseful narratives",
               description: "Mind-bending mysteries, psychological twists, and suspenseful plots that keep you guessing until the very end.",
               tags: ["Mystery", "Suspense", "Psychological"],
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AtkMMsHdw0e6wDxpSYOYOFUtLd/anime-season-premiere-poster-with-dynami-1773419314384-3557f72d.png",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AtkMMsHdw0e6wDxpSYOYOFUtLd/anime-season-premiere-poster-with-dynami-1773419314384-3557f72d.png?_wi=4",
               imageAlt: "Thriller & Mystery anime",
             },
             {
@@ -148,7 +148,7 @@ export default function CategoriesPage() {
               author: "Lighthearted fun",
               description: "Hilarious moments, everyday adventures, and feel-good stories that bring smiles and laughter to your day.",
               tags: ["Humor", "Comedy", "Lighthearted"],
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AtkMMsHdw0e6wDxpSYOYOFUtLd/trending-anime-poster-with-bold-characte-1773419313467-9e320ee2.png",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AtkMMsHdw0e6wDxpSYOYOFUtLd/trending-anime-poster-with-bold-characte-1773419313467-9e320ee2.png?_wi=4",
               imageAlt: "Comedy & Slice of Life anime",
             },
           ]}
