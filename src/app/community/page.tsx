@@ -175,7 +175,6 @@ export default function CommunityPage() {
           buttonAnimation="slide-up"
           textboxLayout="default"
           useInvertedBackground={false}
-          gridVariant="three-columns-all-equal-width"
           animationType="slide-up"
           blogs={[
             {
