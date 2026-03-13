@@ -20,8 +20,7 @@ export default function CommunityPage() {
 
   const footerColumns = [
     {
-      title: "Product",
-      items: [
+      title: "Product",      items: [
         { label: "Features", href: "/features" },
         { label: "Pricing", href: "/pricing" },
         { label: "Categories", href: "/categories" },
@@ -29,8 +28,7 @@ export default function CommunityPage() {
       ],
     },
     {
-      title: "Community",
-      items: [
+      title: "Community",      items: [
         { label: "Forum", href: "/forum" },
         { label: "User Profiles", href: "/profiles" },
         { label: "Reviews", href: "/reviews" },
@@ -38,8 +36,7 @@ export default function CommunityPage() {
       ],
     },
     {
-      title: "Company",
-      items: [
+      title: "Company",      items: [
         { label: "About Us", href: "/about" },
         { label: "Blog", href: "/blog" },
         { label: "Careers", href: "/careers" },
@@ -47,8 +44,7 @@ export default function CommunityPage() {
       ],
     },
     {
-      title: "Legal",
-      items: [
+      title: "Legal",      items: [
         { label: "Privacy Policy", href: "/privacy" },
         { label: "Terms of Service", href: "/terms" },
         { label: "Cookie Policy", href: "/cookies" },
@@ -86,7 +82,8 @@ export default function CommunityPage() {
           tag="👥 Global Community Hub"
           tagIcon={Sparkles}
           tagAnimation="slide-up"
-          background="grid"
+          background={{
+            variant: "animated-grid"}}
           buttons={[
             { text: "Join Discussion", href: "/community" },
             { text: "Explore Profiles", href: "/profiles" },
@@ -97,53 +94,23 @@ export default function CommunityPage() {
           mediaAnimation="slide-up"
           testimonials={[
             {
-              name: "Sakura Tanaka",
-              handle: "@sakura_anime",
-              testimonial: "The community features make AnimeCore feel like home. Found my favorite anime through recommendations!",
-              rating: 5,
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AtkMMsHdw0e6wDxpSYOYOFUtLd/cute-anime-character-avatar-portrait-in--1773419312512-19e50b5c.png?_wi=2",
-              imageAlt: "Sakura's avatar",
-            },
+              name: "Sakura Tanaka",              handle: "@sakura_anime",              testimonial: "The community features make AnimeCore feel like home. Found my favorite anime through recommendations!",              rating: 5,
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AtkMMsHdw0e6wDxpSYOYOFUtLd/cute-anime-character-avatar-portrait-in--1773419312512-19e50b5c.png",              imageAlt: "Sakura's avatar"},
             {
-              name: "Kenji Yamamoto",
-              handle: "@kenji_fan",
-              testimonial: "Best community interactions. Everyone is friendly and passionate about anime here.",
-              rating: 5,
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AtkMMsHdw0e6wDxpSYOYOFUtLd/cool-anime-boy-character-avatar-professi-1773419312816-c444ec4b.png?_wi=2",
-              imageAlt: "Kenji's avatar",
-            },
+              name: "Kenji Yamamoto",              handle: "@kenji_fan",              testimonial: "Best community interactions. Everyone is friendly and passionate about anime here.",              rating: 5,
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AtkMMsHdw0e6wDxpSYOYOFUtLd/cool-anime-boy-character-avatar-professi-1773419312816-c444ec4b.png",              imageAlt: "Kenji's avatar"},
             {
-              name: "Yuki Mizuki",
-              handle: "@yuki_watches",
-              testimonial: "Found lifelong anime friends through AnimeCore. This platform truly brings fans together!",
-              rating: 5,
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AtkMMsHdw0e6wDxpSYOYOFUtLd/professional-anime-character-avatar-for--1773419312673-bdd39084.png?_wi=2",
-              imageAlt: "Yuki's avatar",
-            },
+              name: "Yuki Mizuki",              handle: "@yuki_watches",              testimonial: "Found lifelong anime friends through AnimeCore. This platform truly brings fans together!",              rating: 5,
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AtkMMsHdw0e6wDxpSYOYOFUtLd/professional-anime-character-avatar-for--1773419312673-bdd39084.png",              imageAlt: "Yuki's avatar"},
             {
-              name: "Hiroshi Sato",
-              handle: "@hiroshi_otaku",
-              testimonial: "Community events and watch parties are incredible. Feeling connected to anime fans everywhere.",
-              rating: 5,
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AtkMMsHdw0e6wDxpSYOYOFUtLd/happy-smiling-anime-character-avatar-fri-1773419316045-88273c9b.png?_wi=2",
-              imageAlt: "Hiroshi's avatar",
-            },
+              name: "Hiroshi Sato",              handle: "@hiroshi_otaku",              testimonial: "Community events and watch parties are incredible. Feeling connected to anime fans everywhere.",              rating: 5,
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AtkMMsHdw0e6wDxpSYOYOFUtLd/happy-smiling-anime-character-avatar-fri-1773419316045-88273c9b.png",              imageAlt: "Hiroshi's avatar"},
             {
-              name: "Akira Nakamura",
-              handle: "@akira_cinema",
-              testimonial: "The discussion forums are active and moderated perfectly. Such a welcoming place!",
-              rating: 5,
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AtkMMsHdw0e6wDxpSYOYOFUtLd/passionate-anime-enthusiast-character-av-1773419313114-01032cbf.png?_wi=2",
-              imageAlt: "Akira's avatar",
-            },
+              name: "Akira Nakamura",              handle: "@akira_cinema",              testimonial: "The discussion forums are active and moderated perfectly. Such a welcoming place!",              rating: 5,
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AtkMMsHdw0e6wDxpSYOYOFUtLd/passionate-anime-enthusiast-character-av-1773419313114-01032cbf.png",              imageAlt: "Akira's avatar"},
             {
-              name: "Emi Kobayashi",
-              handle: "@emi_anime_fan",
-              testimonial: "Premium community features unlock endless entertainment and meaningful connections.",
-              rating: 5,
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AtkMMsHdw0e6wDxpSYOYOFUtLd/diverse-anime-community-member-avatar-in-1773419313803-22b237b9.png?_wi=2",
-              imageAlt: "Emi's avatar",
-            },
+              name: "Emi Kobayashi",              handle: "@emi_anime_fan",              testimonial: "Premium community features unlock endless entertainment and meaningful connections.",              rating: 5,
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AtkMMsHdw0e6wDxpSYOYOFUtLd/diverse-anime-community-member-avatar-in-1773419313803-22b237b9.png",              imageAlt: "Emi's avatar"},
           ]}
           testimonialRotationInterval={5000}
           className="relative overflow-hidden"
@@ -167,44 +134,20 @@ export default function CommunityPage() {
           animationType="depth-3d"
           metrics={[
             {
-              id: "metric-members",
-              value: "5.2M+",
-              title: "Active Members",
-              items: [
-                "Daily discussions",
-                "Global audience",
-                "Growing community",
-              ],
+              id: "metric-members",              value: "5.2M+",              title: "Active Members",              items: [
+                "Daily discussions",                "Global audience",                "Growing community"],
             },
             {
-              id: "metric-discussions",
-              value: "1.8M+",
-              title: "Monthly Discussions",
-              items: [
-                "Active threads",
-                "Helpful moderators",
-                "Safe environment",
-              ],
+              id: "metric-discussions",              value: "1.8M+",              title: "Monthly Discussions",              items: [
+                "Active threads",                "Helpful moderators",                "Safe environment"],
             },
             {
-              id: "metric-watchparty",
-              value: "500+",
-              title: "Weekly Watch Parties",
-              items: [
-                "Synchronized viewing",
-                "Live chat events",
-                "Community bonding",
-              ],
+              id: "metric-watchparty",              value: "500+",              title: "Weekly Watch Parties",              items: [
+                "Synchronized viewing",                "Live chat events",                "Community bonding"],
             },
             {
-              id: "metric-feedback",
-              value: "98%",
-              title: "Satisfaction Rate",
-              items: [
-                "Member reviews",
-                "Quality interactions",
-                "Supportive culture",
-              ],
+              id: "metric-feedback",              value: "98%",              title: "Satisfaction Rate",              items: [
+                "Member reviews",                "Quality interactions",                "Supportive culture"],
             },
           ]}
           className="relative"
@@ -236,38 +179,11 @@ export default function CommunityPage() {
           animationType="slide-up"
           blogs={[
             {
-              id: "story-1",
-              category: "Member Spotlight",
-              title: "From Fan to Creator: Mika's Anime Art Journey",
-              excerpt: "Meet Mika, a talented community artist whose anime fan art gained thousands of followers through AnimeCore's creative platform.",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AtkMMsHdw0e6wDxpSYOYOFUtLd/anime-news-article-header-image-with-pro-1773419314041-752fafeb.png?_wi=3",
-              imageAlt: "Community artist spotlight",
-              authorName: "Community Team",
-              authorAvatar: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AtkMMsHdw0e6wDxpSYOYOFUtLd/cute-anime-character-avatar-portrait-in--1773419312512-19e50b5c.png",
-              date: "Dec 21, 2024",
-            },
+              id: "story-1",              category: "Member Spotlight",              title: "From Fan to Creator: Mika's Anime Art Journey",              excerpt: "Meet Mika, a talented community artist whose anime fan art gained thousands of followers through AnimeCore's creative platform.",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AtkMMsHdw0e6wDxpSYOYOFUtLd/anime-news-article-header-image-with-pro-1773419314041-752fafeb.png",              imageAlt: "Community artist spotlight",              authorName: "Community Team",              authorAvatar: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AtkMMsHdw0e6wDxpSYOYOFUtLd/cute-anime-character-avatar-portrait-in--1773419312512-19e50b5c.png",              date: "Dec 21, 2024"},
             {
-              id: "story-2",
-              category: "Event Recap",
-              title: "AnimeCore Global Watch Party: Record Participation",
-              excerpt: "Over 200,000 fans watched together during our global anime premiere event, creating unforgettable moments and connections.",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AtkMMsHdw0e6wDxpSYOYOFUtLd/breaking-anime-news-visual-with-eye-catc-1773419313823-cb0c0c10.png?_wi=3",
-              imageAlt: "Global watch party success",
-              authorName: "Events Team",
-              authorAvatar: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AtkMMsHdw0e6wDxpSYOYOFUtLd/cool-anime-boy-character-avatar-professi-1773419312816-c444ec4b.png",
-              date: "Dec 20, 2024",
-            },
+              id: "story-2",              category: "Event Recap",              title: "AnimeCore Global Watch Party: Record Participation",              excerpt: "Over 200,000 fans watched together during our global anime premiere event, creating unforgettable moments and connections.",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AtkMMsHdw0e6wDxpSYOYOFUtLd/breaking-anime-news-visual-with-eye-catc-1773419313823-cb0c0c10.png",              imageAlt: "Global watch party success",              authorName: "Events Team",              authorAvatar: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AtkMMsHdw0e6wDxpSYOYOFUtLd/cool-anime-boy-character-avatar-professi-1773419312816-c444ec4b.png",              date: "Dec 20, 2024"},
             {
-              id: "story-3",
-              category: "Community News",
-              title: "New Community Moderators Chosen: Meet The Team",
-              excerpt: "Five dedicated community members have been selected as moderators for their exceptional contributions to fostering a positive environment.",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AtkMMsHdw0e6wDxpSYOYOFUtLd/anime-success-story-news-image-with-cele-1773419314156-e88df940.png?_wi=3",
-              imageAlt: "New moderators announcement",
-              authorName: "Community Management",
-              authorAvatar: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AtkMMsHdw0e6wDxpSYOYOFUtLd/professional-anime-character-avatar-for--1773419312673-bdd39084.png",
-              date: "Dec 19, 2024",
-            },
+              id: "story-3",              category: "Community News",              title: "New Community Moderators Chosen: Meet The Team",              excerpt: "Five dedicated community members have been selected as moderators for their exceptional contributions to fostering a positive environment.",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AtkMMsHdw0e6wDxpSYOYOFUtLd/anime-success-story-news-image-with-cele-1773419314156-e88df940.png",              imageAlt: "New moderators announcement",              authorName: "Community Management",              authorAvatar: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AtkMMsHdw0e6wDxpSYOYOFUtLd/professional-anime-character-avatar-for--1773419312673-bdd39084.png",              date: "Dec 19, 2024"},
           ]}
           className="relative"
           containerClassName="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16"
